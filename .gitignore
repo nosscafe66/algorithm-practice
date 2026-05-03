@@ -1,0 +1,24 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+
+# Go
+*.exe
+go.sum
+
+# TypeScript / Node
+node_modules/
+*.js
+*.d.ts
+tsconfig.json
+
+# Scala
+target/
+.bsp/
+.metals/
+
+# Editor
+.vscode/
+.idea/
+*.swp
